@@ -2695,7 +2695,7 @@ private void deleteLibrarySound(String category, int index) {
 
                 runOnUiThread(() -> {
                     message("🎵 Звук назначен: " + name);
-                    previewSoundSpec(spec, giftKey);
+                    previewSoundSpec(spec);
                     if (dialog != null && dialog.isShowing()) {
                         dialog.dismiss();
                     }
